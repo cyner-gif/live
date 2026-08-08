@@ -16,11 +16,11 @@ while True:
       
     A = pyfiglet.figlet_format("Guess")
     print(RED + A + RESET)
-      B = input(BLUE + "Enter: " + RESET)
-    B = B.split()
+    B = input(BLUE + "Enter: " + RESET)
+    B = B.strip()
 
     if B == "":
-        print(GREEN + "CONGRATULATIONS! YOU HAVE GUESSED THE WORD CORRECTLY!" + RESET)
+        print(GREEN + "CONGRATULATIONS! YOU HAVE GUESSED THE WORD CORRECTLY. ANSWSER WAS JUST NOTHING!" + RESET)
         time.sleep(2)
         break
 
