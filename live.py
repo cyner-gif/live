@@ -21,14 +21,14 @@ while True:
 
     if B == "":
         print(GREEN + "CONGRATULATIONS! YOU HAVE GUESSED THE WORD CORRECTLY. ANSWSER WAS JUST NOTHING!" + RESET)
-        time.sleep(4)
+        time.sleep(3)
         break
 
     elif B == "e":
         print(YELLOW + "Exiting the game..." + RESET)
-        time.sleep(4)
+        time.sleep(3)
         break
 
     else:
         print(RED + "Incorrect guess. Try again!\n" + RESET)
-        time.sleep(4)
+        time.sleep(3)
